@@ -1,37 +1,46 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Page Not Found</title>
-    <style>
-        body { 
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            text-align: center; 
-            padding-top: 100px;
-            background: #f4f4f4;
-        }
-        h1 { 
-            color: #667eea;
-            font-size: 3em;
-            margin-bottom: 20px;
-        }
-        p {
-            font-size: 1.1em;
-            color: #333;
-        }
-        a {
-            color: #667eea;
-            text-decoration: none;
-            font-weight: bold;
-        }
-        a:hover {
-            text-decoration: underline;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Page not found | Spencer Mukui</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><rect width=%2264%22 height=%2264%22 rx=%2212%22 fill=%22%230F5F5C%22/><circle cx=%2218%22 cy=%2232%22 r=%226%22 fill=%22%23EEF2F1%22/><circle cx=%2246%22 cy=%2232%22 r=%226%22 fill=%22%23EEF2F1%22/><rect x=%2222%22 y=%2230%22 width=%2220%22 height=%224%22 fill=%22%23EEF2F1%22/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@600&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root { --paper: #EEF2F1; --ink: #102B29; --teal: #0F5F5C; --rust: #A5472F; --muted: #566B68; --rule: #C9D3D1; }
+@media (prefers-color-scheme: dark) {
+  :root { --paper: #0F1B1A; --ink: #DCE8E6; --teal: #5FBDB5; --rust: #E58C72; --muted: #93A8A4; --rule: #2A3D3B; }
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: var(--paper); color: var(--ink); font: 400 1.0625rem/1.6 "IBM Plex Sans", system-ui, sans-serif; min-height: 100vh; display: flex; align-items: center; }
+.wrap { width: 100%; max-width: 1080px; margin: 0 auto; padding: 48px 28px; }
+.prompt { font: 400 0.95rem/1.4 "IBM Plex Mono", ui-monospace, monospace; color: var(--muted); }
+.out { margin: 18px 0 30px; border-top: 1.5px solid var(--ink); font: 400 0.95rem/1.4 "IBM Plex Mono", ui-monospace, monospace; }
+.out p { display: grid; grid-template-columns: 3ch minmax(0, 1fr); gap: 24px; padding: 13px 0; border-bottom: 1px solid var(--rule); }
+.out span:first-child { color: var(--muted); }
+.out .lost { color: var(--rust); }
+h1 { font: 600 clamp(2.5rem, 6vw, 4.5rem)/1 "IBM Plex Sans Condensed", "IBM Plex Sans", system-ui, sans-serif; letter-spacing: -0.015em; max-width: 18ch; }
+.lede { margin-top: 16px; color: var(--muted); max-width: 52ch; }
+.btn { display: inline-block; margin-top: 28px; font: 500 0.95rem/1 "IBM Plex Sans", system-ui, sans-serif; padding: 12px 18px; border-radius: 6px; text-decoration: none; background: var(--teal); color: var(--paper); border: 1.5px solid var(--teal); }
+.btn:hover { background: var(--ink); border-color: var(--ink); }
+:focus-visible { outline: 3px solid var(--rust); outline-offset: 3px; }
+@media (max-width: 760px) { .wrap { padding: 36px 20px; } .out p { gap: 14px; grid-template-columns: 2.5ch minmax(0, 1fr); } }
+</style>
 </head>
 <body>
-    <h1>404</h1>
-    <h2>Page Not Found</h2>
-    <p>Sorry, the page you're looking for doesn't exist.</p>
-    <p><a href="index.html">← Go back home</a></p>
+<main class="wrap">
+  <p class="prompt">$ traceroute this-page</p>
+  <div class="out" aria-hidden="true">
+    <p><span>1</span><span>d2tt07sy77xe1b.cloudfront.net</span></p>
+    <p><span>2</span><span>spencer-portfolio-site (S3)</span></p>
+    <p class="lost"><span>3</span><span>* * *  no such file</span></p>
+  </div>
+  <h1>This page didn't make it to the last hop.</h1>
+  <p class="lede">The address may be mistyped, or the page has moved. Everything on this site lives on the home page.</p>
+  <a class="btn" href="/">Go to the home page</a>
+</main>
 </body>
 </html>

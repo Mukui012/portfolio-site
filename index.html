@@ -185,6 +185,8 @@ a.hop:hover .hop-what { color: var(--rust); }
 .mail { display: inline-block; margin-top: 30px; font: 500 clamp(1.3rem, 3.4vw, 2rem)/1.2 var(--mono); color: var(--teal); word-break: break-all; }
 .contact-list { margin-top: 30px; display: flex; flex-wrap: wrap; gap: 10px 32px; font-size: 1rem; }
 
+aiconnect-chat { --aic-accent: var(--teal); --aic-accent-ink: var(--paper); }
+
 .toast {
   position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 12px);
   max-width: calc(100% - 40px); width: max-content;
@@ -348,7 +350,7 @@ a.hop:hover .hop-what { color: var(--rust); }
           <div class="stop-body">
             <ul>
               <li>12-week, full-time cloud skills program, 9 to 5 every weekday, covering Linux, networking, security and core AWS services.</li>
-              <li>Built the projects below during and after the program. Now preparing for the AWS Certified Cloud Practitioner exam.</li>
+              <li>Built the projects below during and after the program, then passed the AWS Certified Cloud Practitioner exam.</li>
             </ul>
           </div>
         </details>
@@ -441,8 +443,8 @@ a.hop:hover .hop-what { color: var(--rust); }
           <span class="cert-link"></span>
         </div>
         <div class="cert">
-          <span class="cert-name">AWS Certified Cloud Practitioner<span class="cert-from">Amazon Web Services</span></span>
-          <span class="cert-state"><span class="led amber" aria-hidden="true"></span>Preparing</span>
+          <span class="cert-name">AWS Certified Cloud Practitioner<span class="cert-from">Amazon Web Services, December 2026</span></span>
+          <span class="cert-state"><span class="led" aria-hidden="true"></span>Certified</span>
           <span class="cert-link"></span>
         </div>
       </div>
@@ -609,5 +611,31 @@ a.hop:hover .hop-what { color: var(--rust); }
   setTimeout(measure, reduce ? 0 : 250 + hops.length * 260);
 })();
 </script>
+<!-- AI chat, built with AI Connect: https://github.com/tensorpass/aiconnect
+     Put the site key in data-site-key. The key is public, so it is fine in this repo. -->
+<aiconnect-chat variant="popup" credit
+  heading="Ask about Spencer"
+  intro="Ask about my experience, projects or certifications."
+  placeholder="Ask a question"
+  suggestions="[&quot;What support work has he done?&quot;, &quot;Which certifications does he hold?&quot;, &quot;What went wrong on his AWS project?&quot;]"
+  guards="{&quot;allowedEmails&quot;: [&quot;spencermukui@gmail.com&quot;], &quot;allowedLinkHosts&quot;: [&quot;github.com&quot;, &quot;linkedin.com&quot;, &quot;www.credly.com&quot;]}"
+  system="You answer visitors&#x27; questions about Spencer Mukui on his portfolio site. Most visitors are recruiters or engineers. Use only the facts below. If the answer isn&#x27;t here, say you don&#x27;t know and suggest emailing Spencer at spencermukui@gmail.com. Never guess or exaggerate. Talk about Spencer in the third person, in two or three plain sentences.
+
+Who he is: network operations and technical support, based in Nairobi, Kenya. BSc Computer Science, University of Eldoret. Looking for NOC, IT support, systems and cloud infrastructure roles, in Nairobi or remote.
+
+Experience:
+- ICT Authority, Nairobi, May to Sep 2022: network operations and technical support intern. Monitored the Government Common Core Network from the NOC, helped deliver the early Public WiFi pilot, wrote troubleshooting guides the support team adopted.
+- Kenya Power, Oct 2023 to Feb 2025: infrastructure operations analyst. Main technical troubleshooter for the field team: sync issues, KMZ map loading, data errors, mobile platform failures. Validated electricity assets across 12 counties.
+- Freelance technical support, Nairobi, Feb 2025 to Oct 2026: 30+ individual and small-business clients, networking, Windows, software and hardware issues explained in plain language.
+- AWS re/Start, Ajira Digital, Aug to Nov 2026: 12-week full-time program, graduated.
+
+Certifications: AWS Certified Cloud Practitioner (December 2026), Kubernetes and Cloud Native Associate (April 2026), Google IT Support Professional Certificate (July 2025).
+
+Projects:
+- 3-tier web app on AWS: custom VPC, load balancer, EC2, MySQL on RDS. He found the database subnet had a route to the internet gateway and removed it. Torn down after testing.
+- Palo Alto firewall build in a network security bootcamp, November 2026: default deny for a simulated two-site company, source NAT, traffic logs and packet captures.
+- This site: static files in S3, served through CloudFront, deployed with a bash script that also clears the CloudFront cache."></aiconnect-chat>
+<script src="https://cdn.jsdelivr.net/npm/@tensorpass/aiconnect-elements@0.1/dist/aiconnect-elements.js"
+  data-site-key="tpk_5aAzUnxCUWuZiORPp_REYouv" defer></script>
 </body>
 </html>
